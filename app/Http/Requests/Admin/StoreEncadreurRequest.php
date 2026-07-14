@@ -1,0 +1,50 @@
+<?php
+
+namespace App\Http\Requests\Admin;
+
+use App\Models\User;
+use Illuminate\Validation\Rule;
+use Illuminate\Foundation\Http\FormRequest;
+
+class StoreEncadreurRequest extends FormRequest
+{
+    public function authorize(): bool
+    {
+        return true;
+    }
+
+    public function rules(): array
+    {
+        return [
+            'name' => [
+                'required',
+                'string',
+                'max:255',
+                Rule::unique('users', 'name')->where(fn ($query) => $query
+                    ->where('role', User::ROLE_ENCADREUR)
+                    ->where('is_active', true)),
+            ],
+            'email' => ['required', 'string', 'lowercase', 'email', 'max:255', 'unique:users'],
+            'password' => ['required', 'string', 'min:8'],
+            'service_id' => ['required', 'exists:services,id'],
+            'specialite' => ['nullable', 'string', 'max:255'],
+            'capacite_max' => ['required', 'integer', 'min:1', 'max:50'],
+        ];
+    }
+
+    public function messages(): array
+    {
+        return [
+            'name.required' => 'Le nom est obligatoire.',
+            'name.unique' => 'Un encadreur actif porte déjà ce nom.',
+            'email.required' => 'L\'email est obligatoire.',
+            'email.unique' => 'Cet email est déjà utilisé.',
+            'password.required' => 'Le mot de passe est obligatoire.',
+            'service_id.required' => 'Le service est obligatoire.',
+            'service_id.exists' => 'Le service sélectionné est invalide.',
+            'capacite_max.required' => 'La capacité maximale est obligatoire.',
+            'capacite_max.min' => 'La capacité minimale est de 1.',
+            'capacite_max.max' => 'La capacité maximale est de 50.',
+        ];
+    }
+}

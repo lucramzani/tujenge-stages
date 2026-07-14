@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 320" role="img" aria-labelledby="title desc">
+  <title id="title">TuJenge - Institution de Microfinance</title>
+  <desc id="desc">Logo TuJenge avec cube en briques vert et gris et nom de l'institution.</desc>
+  <defs>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f7a20"/>
+      <stop offset="100%" stop-color="#0a5f17"/>
+    </linearGradient>
+    <linearGradient id="shadow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#737373"/>
+      <stop offset="100%" stop-color="#5f5f5f"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="980" height="320" fill="#ffffff"/>
+
+  <g transform="translate(294 18)">
+    <path d="M100 8 L220 22 L220 63 L100 50 Z" fill="url(#green)"/>
+    <g fill="url(#shadow)">
+      <rect x="52" y="56" width="48" height="26" rx="3" transform="rotate(4 52 56)"/>
+      <rect x="104" y="62" width="48" height="26" rx="3" transform="rotate(4 104 62)"/>
+      <rect x="156" y="68" width="48" height="26" rx="3" transform="rotate(4 156 68)"/>
+
+      <rect x="47" y="92" width="48" height="26" rx="3" transform="rotate(4 47 92)"/>
+      <rect x="99" y="98" width="48" height="26" rx="3" transform="rotate(4 99 98)"/>
+      <rect x="151" y="104" width="48" height="26" rx="3" transform="rotate(4 151 104)"/>
+
+      <rect x="42" y="128" width="48" height="26" rx="3" transform="rotate(4 42 128)"/>
+      <rect x="94" y="134" width="48" height="26" rx="3" transform="rotate(4 94 134)"/>
+      <rect x="146" y="140" width="48" height="26" rx="3" transform="rotate(4 146 140)"/>
+
+      <rect x="37" y="164" width="48" height="26" rx="3" transform="rotate(4 37 164)"/>
+      <rect x="89" y="170" width="48" height="26" rx="3" transform="rotate(4 89 170)"/>
+      <rect x="141" y="176" width="48" height="26" rx="3" transform="rotate(4 141 176)"/>
+    </g>
+
+    <g fill="url(#green)">
+      <rect x="102" y="56" width="48" height="26" rx="3" transform="rotate(4 102 56)"/>
+      <rect x="102" y="92" width="48" height="26" rx="3" transform="rotate(4 102 92)"/>
+      <rect x="102" y="128" width="48" height="26" rx="3" transform="rotate(4 102 128)"/>
+      <rect x="102" y="164" width="48" height="26" rx="3" transform="rotate(4 102 164)"/>
+    </g>
+
+    <g fill="url(#shadow)">
+      <rect x="214" y="52" width="42" height="24" rx="3" transform="rotate(-24 214 52)"/>
+      <rect x="252" y="74" width="42" height="24" rx="3" transform="rotate(-24 252 74)"/>
+      <rect x="290" y="96" width="42" height="24" rx="3" transform="rotate(-24 290 96)"/>
+      <rect x="204" y="84" width="42" height="24" rx="3" transform="rotate(-24 204 84)"/>
+      <rect x="242" y="106" width="42" height="24" rx="3" transform="rotate(-24 242 106)"/>
+      <rect x="280" y="128" width="42" height="24" rx="3" transform="rotate(-24 280 128)"/>
+      <rect x="194" y="116" width="42" height="24" rx="3" transform="rotate(-24 194 116)"/>
+      <rect x="232" y="138" width="42" height="24" rx="3" transform="rotate(-24 232 138)"/>
+      <rect x="270" y="160" width="42" height="24" rx="3" transform="rotate(-24 270 160)"/>
+      <rect x="184" y="148" width="42" height="24" rx="3" transform="rotate(-24 184 148)"/>
+      <rect x="222" y="170" width="42" height="24" rx="3" transform="rotate(-24 222 170)"/>
+      <rect x="260" y="192" width="42" height="24" rx="3" transform="rotate(-24 260 192)"/>
+    </g>
+
+    <path d="M58 214 L98 224 L98 250 L58 240 Z" fill="url(#shadow)"/>
+    <path d="M106 220 L148 228 L148 254 L106 246 Z" fill="url(#green)"/>
+    <path d="M154 226 L194 234 L194 260 L154 252 Z" fill="url(#shadow)"/>
+    <path d="M202 232 L242 240 L242 266 L202 258 Z" fill="url(#shadow)"/>
+  </g>
+
+  <rect x="40" y="224" width="900" height="88" fill="url(#green)"/>
+  <text x="490" y="286" text-anchor="middle" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="92" font-weight="700" letter-spacing="3">TUJENGE</text>
+
+  <text x="490" y="313" text-anchor="middle" fill="#111111" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">
+    Institution de Microfinance TUJENGE Sarl
+  </text>
+</svg>
